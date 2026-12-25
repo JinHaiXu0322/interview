@@ -12,11 +12,13 @@
 | [具身感知](https://jinhaixu0322.github.io/interview/embodied.html) | 7 | 126 | 32 | [公司面经](https://jinhaixu0322.github.io/interview/embodied.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/embodied.html#gallery) |
 | [VLA 算法](https://jinhaixu0322.github.io/interview/vla.html) | 8 | 210 | 44 | [公司面经](https://jinhaixu0322.github.io/interview/vla.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/vla.html#gallery) |
 
-[本次修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[上轮精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
+**[本轮精讲 106 题](https://jinhaixu0322.github.io/interview/?deep=1)**　·　[上轮修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[早期精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
 
-本轮逐题核对五册的 3,284 道问答，补全推导、遗漏的子问和适用条件。修正了[多头注意力的形状检查](https://jinhaixu0322.github.io/interview/llm.html#NL05-Q04)和[标量卡尔曼滤波的方差更新](https://jinhaixu0322.github.io/interview/embodied.html#KR01-Q02)。两处实现都通过了数值对照，示例代码的测试只覆盖选定输入。
+本轮补充关键推导、判断依据和适用边界。可从[怎样选 LoRA 的秩和缩放](https://jinhaixu0322.github.io/interview/llm.html#JL25-Q04)、[线程被唤醒后为什么还得检查条件](https://jinhaixu0322.github.io/interview/agent.html#AL05-Q03)或[怎样验证 VLA 微调效果](https://jinhaixu0322.github.io/interview/vla.html#DV03-Q02)开始阅读。
 
-133 道题附有原理参阅链接，指向论文、技术规范或源码。面试问题的来源见题下的原帖。部分平台对访问有限制，不能保证所有链接始终可用。
+修正了 [PPO 有效动作损失](https://jinhaixu0322.github.io/interview/llm.html#FL16-Q03)、[PPO 连续控制](https://jinhaixu0322.github.io/interview/driving.html#DB01-Q11)、[GRPO](https://jinhaixu0322.github.io/interview/llm.html#L12-Q06)、[KL 散度](https://jinhaixu0322.github.io/interview/llm.html#RX09-Q09) 和[滑动窗口均值](https://jinhaixu0322.github.io/interview/embodied.html#KR01-Q01)的数值边界问题。示例代码通过选定输入的测试，使用时还需核对数据精度、掩码与归约方式。
+
+161 道题附有原理参阅链接，指向论文、技术规范或源码。面试问题的来源见题下的原帖。部分平台对访问有限制，不能保证所有链接始终可用。
 
 ## 阅读方式
 
