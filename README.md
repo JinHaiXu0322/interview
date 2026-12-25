@@ -2,17 +2,19 @@
 
 **[在线阅读与跨岗位搜索](https://jinhaixu0322.github.io/interview/)**　·　[下载五册离线版](https://jinhaixu0322.github.io/interview/five-books.zip)
 
-五个岗位，3284 道面试题，来自 435 篇公开面经。162 张原理图关联 1281 道题，跨岗位共用的图只统计一次。
+五个岗位，3284 道面试题，来自 435 篇公开面经。224 张原理图关联 1521 道题，跨岗位共用的图只统计一次。
 
 | 岗位手册 | 专题 | 题目 | 图解 | 直达 |
 |---|---:|---:|---:|---|
-| [大模型算法](https://jinhaixu0322.github.io/interview/llm.html) | 12 | 1052 | 70 | [公司面经](https://jinhaixu0322.github.io/interview/llm.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/llm.html#gallery) |
-| [Agent 开发](https://jinhaixu0322.github.io/interview/agent.html) | 14 | 1705 | 53 | [公司面经](https://jinhaixu0322.github.io/interview/agent.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/agent.html#gallery) |
-| [自动驾驶感知](https://jinhaixu0322.github.io/interview/driving.html) | 6 | 191 | 41 | [公司面经](https://jinhaixu0322.github.io/interview/driving.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/driving.html#gallery) |
-| [具身感知](https://jinhaixu0322.github.io/interview/embodied.html) | 7 | 126 | 32 | [公司面经](https://jinhaixu0322.github.io/interview/embodied.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/embodied.html#gallery) |
-| [VLA 算法](https://jinhaixu0322.github.io/interview/vla.html) | 8 | 210 | 44 | [公司面经](https://jinhaixu0322.github.io/interview/vla.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/vla.html#gallery) |
+| [大模型算法](https://jinhaixu0322.github.io/interview/llm.html) | 12 | 1052 | 88 | [公司面经](https://jinhaixu0322.github.io/interview/llm.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/llm.html#gallery) |
+| [Agent 开发](https://jinhaixu0322.github.io/interview/agent.html) | 14 | 1705 | 79 | [公司面经](https://jinhaixu0322.github.io/interview/agent.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/agent.html#gallery) |
+| [自动驾驶感知](https://jinhaixu0322.github.io/interview/driving.html) | 6 | 191 | 59 | [公司面经](https://jinhaixu0322.github.io/interview/driving.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/driving.html#gallery) |
+| [具身感知](https://jinhaixu0322.github.io/interview/embodied.html) | 7 | 126 | 44 | [公司面经](https://jinhaixu0322.github.io/interview/embodied.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/embodied.html#gallery) |
+| [VLA 算法](https://jinhaixu0322.github.io/interview/vla.html) | 8 | 210 | 60 | [公司面经](https://jinhaixu0322.github.io/interview/vla.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/vla.html#gallery) |
 
-**[本轮改答 231 题](https://jinhaixu0322.github.io/interview/?review=1)**　·　[原理精讲 106 题](https://jinhaixu0322.github.io/interview/?deep=1)　·　[前次修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[早期精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
+**[新增图解 62 张](https://jinhaixu0322.github.io/interview/#new-figures)**　·　[复审改答 231 题](https://jinhaixu0322.github.io/interview/?review=1)　·　[原理精讲 106 题](https://jinhaixu0322.github.io/interview/?deep=1)　·　[前次修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[早期精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
+
+新图均已放入对应题目，点图可放大或保存。可从[分布式采样补齐](https://jinhaixu0322.github.io/interview/llm.html#draw-viz-lm-sampler)、[工具结果乱序返回](https://jinhaixu0322.github.io/interview/agent.html#draw-viz-ag-pair)、[图像分块接缝](https://jinhaixu0322.github.io/interview/driving.html#draw-viz-per-tile)、[卡尔曼增益](https://jinhaixu0322.github.io/interview/embodied.html#draw-viz-per-kalman)或[动作反归一化](https://jinhaixu0322.github.io/interview/vla.html#draw-viz-bot-units)开始。
 
 五册共复审 3,284 道问答。基础题保留直接结论，原理题补推导和成立条件，工程题说明排查顺序与验证方法。可从[审批过期或写入回执丢失怎么办](https://jinhaixu0322.github.io/interview/agent.html#A18-Q03)、[零误标能说明什么](https://jinhaixu0322.github.io/interview/driving.html#JC04-Q04)和[位置观测如何修正航向](https://jinhaixu0322.github.io/interview/embodied.html#HR01-Q14)开始。
 
