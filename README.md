@@ -12,7 +12,9 @@
 | [具身感知](https://jinhaixu0322.github.io/interview/embodied.html) | 7 | 126 | 32 | [公司面经](https://jinhaixu0322.github.io/interview/embodied.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/embodied.html#gallery) |
 | [VLA 算法](https://jinhaixu0322.github.io/interview/vla.html) | 8 | 210 | 44 | [公司面经](https://jinhaixu0322.github.io/interview/vla.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/vla.html#gallery) |
 
-[查看本轮新增的 264 道题](https://jinhaixu0322.github.io/interview/?new=1)，可在搜索框中继续输入公司、岗位或技术关键词。
+[阅读本次精校的 549 道解答](https://jinhaixu0322.github.io/interview/?revised=1)　·　[查看上批新增的 264 道题](https://jinhaixu0322.github.io/interview/?new=1)
+
+精校重点包括原理推导、实现步骤、适用条件和常见误区。125 道题的答案附有原理参阅链接，指向相关论文、技术规范或源码。题目来源请看题下的面经原帖。
 
 ## 阅读方式
 
