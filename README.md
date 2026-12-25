@@ -12,9 +12,11 @@
 | [具身感知](https://jinhaixu0322.github.io/interview/embodied.html) | 7 | 126 | 32 | [公司面经](https://jinhaixu0322.github.io/interview/embodied.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/embodied.html#gallery) |
 | [VLA 算法](https://jinhaixu0322.github.io/interview/vla.html) | 8 | 210 | 44 | [公司面经](https://jinhaixu0322.github.io/interview/vla.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/vla.html#gallery) |
 
-[阅读本次精校的 549 道解答](https://jinhaixu0322.github.io/interview/?revised=1)　·　[查看上批新增的 264 道题](https://jinhaixu0322.github.io/interview/?new=1)
+[本次修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[上轮精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
 
-精校重点包括原理推导、实现步骤、适用条件和常见误区。125 道题的答案附有原理参阅链接，指向相关论文、技术规范或源码。题目来源请看题下的面经原帖。
+本轮逐题核对五册的 3,284 道问答，补全推导、遗漏的子问和适用条件。修正了[多头注意力的形状检查](https://jinhaixu0322.github.io/interview/llm.html#NL05-Q04)和[标量卡尔曼滤波的方差更新](https://jinhaixu0322.github.io/interview/embodied.html#KR01-Q02)。两处实现都通过了数值对照，示例代码的测试只覆盖选定输入。
+
+133 道题附有原理参阅链接，指向论文、技术规范或源码。面试问题的来源见题下的原帖。部分平台对访问有限制，不能保证所有链接始终可用。
 
 ## 阅读方式
 
