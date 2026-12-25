@@ -12,11 +12,11 @@
 | [具身感知](https://jinhaixu0322.github.io/interview/embodied.html) | 7 | 126 | 32 | [公司面经](https://jinhaixu0322.github.io/interview/embodied.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/embodied.html#gallery) |
 | [VLA 算法](https://jinhaixu0322.github.io/interview/vla.html) | 8 | 210 | 44 | [公司面经](https://jinhaixu0322.github.io/interview/vla.html#sources) · [原理图解](https://jinhaixu0322.github.io/interview/vla.html#gallery) |
 
-**[本轮精讲 106 题](https://jinhaixu0322.github.io/interview/?deep=1)**　·　[上轮修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[早期精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
+**[本轮改答 231 题](https://jinhaixu0322.github.io/interview/?review=1)**　·　[原理精讲 106 题](https://jinhaixu0322.github.io/interview/?deep=1)　·　[前次修订 269 题](https://jinhaixu0322.github.io/interview/?corrected=1)　·　[早期精校 549 题](https://jinhaixu0322.github.io/interview/?revised=1)　·　[上批新增 264 题](https://jinhaixu0322.github.io/interview/?new=1)
 
-本轮补充关键推导、判断依据和适用边界。可从[怎样选 LoRA 的秩和缩放](https://jinhaixu0322.github.io/interview/llm.html#JL25-Q04)、[线程被唤醒后为什么还得检查条件](https://jinhaixu0322.github.io/interview/agent.html#AL05-Q03)或[怎样验证 VLA 微调效果](https://jinhaixu0322.github.io/interview/vla.html#DV03-Q02)开始阅读。
+五册共复审 3,284 道问答。基础题保留直接结论，原理题补推导和成立条件，工程题说明排查顺序与验证方法。可从[审批过期或写入回执丢失怎么办](https://jinhaixu0322.github.io/interview/agent.html#A18-Q03)、[零误标能说明什么](https://jinhaixu0322.github.io/interview/driving.html#JC04-Q04)和[位置观测如何修正航向](https://jinhaixu0322.github.io/interview/embodied.html#HR01-Q14)开始。
 
-修正了 [PPO 有效动作损失](https://jinhaixu0322.github.io/interview/llm.html#FL16-Q03)、[PPO 连续控制](https://jinhaixu0322.github.io/interview/driving.html#DB01-Q11)、[GRPO](https://jinhaixu0322.github.io/interview/llm.html#L12-Q06)、[KL 散度](https://jinhaixu0322.github.io/interview/llm.html#RX09-Q09) 和[滑动窗口均值](https://jinhaixu0322.github.io/interview/embodied.html#KR01-Q01)的数值边界问题。示例代码通过选定输入的测试，使用时还需核对数据精度、掩码与归约方式。
+修正了 [GRPO](https://jinhaixu0322.github.io/interview/llm.html#L12-Q06) 在组内同分时因浮点舍入产生多余策略梯度的问题，补充了 [IoU 损失](https://jinhaixu0322.github.io/interview/llm.html#FL11-Q06) 在极端坐标尺度下的数值边界。参考实现已用选定输入测试，实际使用还需核对精度、设备与数据范围。
 
 161 道题附有原理参阅链接，指向论文、技术规范或源码。面试问题的来源见题下的原帖。部分平台对访问有限制，不能保证所有链接始终可用。
 
